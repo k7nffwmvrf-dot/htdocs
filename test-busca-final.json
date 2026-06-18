@@ -1,0 +1,20 @@
+{
+  "cnpj": [],
+  "cnpj_raiz": [],
+  "situacao_cadastral": ["ATIVA"],
+  "codigo_atividade_principal": [],
+  "codigo_natureza_juridica": [],
+  "incluir_atividade_secundaria": false,
+  "uf": ["TO"],
+  "municipio": ["PALMAS"],
+  "bairro": [],
+  "cep": [],
+  "ddd": [],
+  "data_abertura": {},
+  "capital_social": {"minimo": 0, "maximo": 0},
+  "mei": {"optante": false, "excluir_optante": false},
+  "simples": {"optante": false, "excluir_optante": false},
+  "mais_filtros": {"somente_matriz": false, "somente_filial": false, "com_email": false, "com_telefone": false, "somente_fixo": false, "somente_celular": false},
+  "limite": 20,
+  "busca_textual": [{"texto": ["MERCADINHO"], "tipo_busca": "exata", "razao_social": true, "nome_fantasia": true, "nome_socio": false}]
+}
